@@ -1,0 +1,3212 @@
+[
+  {
+    "id": "toor_dal",
+    "name": "Toor Dal",
+    "nameHindi": "अरहर दाल",
+    "nameTelugu": "కందిపప్పు",
+    "nameTamil": "துவரம் பருப்பு",
+    "category": "Dals & Pulses",
+    "subcategory": "Dal",
+    "unit": "kg",
+    "commonBrands": [
+      "Tata Sampann",
+      "Fortune",
+      "India Gate"
+    ],
+    "popularity": 100,
+    "searchAliases": [
+      "arhar dal",
+      "pigeon pea",
+      "tuvar dal"
+    ]
+  },
+  {
+    "id": "chana_dal",
+    "name": "Chana Dal",
+    "nameHindi": "चना दाल",
+    "nameTelugu": "శనగపప్పు",
+    "nameTamil": "கடலை பருப்பு",
+    "category": "Dals & Pulses",
+    "subcategory": "Dal",
+    "unit": "kg",
+    "commonBrands": [
+      "Tata Sampann",
+      "Fortune"
+    ],
+    "popularity": 95,
+    "searchAliases": [
+      "bengal gram",
+      "split chickpea"
+    ]
+  },
+  {
+    "id": "moong_dal",
+    "name": "Moong Dal",
+    "nameHindi": "मूंग दाल",
+    "nameTelugu": "పెసరపప్పు",
+    "nameTamil": "பாசிப்பருப்பு",
+    "category": "Dals & Pulses",
+    "subcategory": "Dal",
+    "unit": "kg",
+    "commonBrands": [
+      "Tata Sampann",
+      "Fortune"
+    ],
+    "popularity": 93,
+    "searchAliases": [
+      "green gram",
+      "mung dal"
+    ]
+  },
+  {
+    "id": "urad_dal",
+    "name": "Urad Dal",
+    "nameHindi": "उड़द दाल",
+    "nameTelugu": "మినపప్పు",
+    "nameTamil": "உளுந்தம் பருப்பு",
+    "category": "Dals & Pulses",
+    "subcategory": "Dal",
+    "unit": "kg",
+    "commonBrands": [
+      "Tata Sampann",
+      "Fortune"
+    ],
+    "popularity": 90,
+    "searchAliases": [
+      "black gram",
+      "urad"
+    ]
+  },
+  {
+    "id": "masoor_dal",
+    "name": "Masoor Dal",
+    "nameHindi": "मसूर दाल",
+    "nameTelugu": "మసూర్ పప్పు",
+    "nameTamil": "மசூர் பருப்பு",
+    "category": "Dals & Pulses",
+    "subcategory": "Dal",
+    "unit": "kg",
+    "commonBrands": [
+      "Tata Sampann",
+      "Fortune"
+    ],
+    "popularity": 88,
+    "searchAliases": [
+      "red lentil",
+      "masur dal"
+    ]
+  },
+  {
+    "id": "rajma",
+    "name": "Rajma",
+    "nameHindi": "राजमा",
+    "nameTelugu": "రాజ్మా",
+    "nameTamil": "ராஜ்மா",
+    "category": "Dals & Pulses",
+    "subcategory": "Beans",
+    "unit": "kg",
+    "commonBrands": [
+      "Tata Sampann",
+      "Organic Tattva"
+    ],
+    "popularity": 85,
+    "searchAliases": [
+      "kidney beans",
+      "rajma beans"
+    ]
+  },
+  {
+    "id": "chole",
+    "name": "Chole (Kabuli Chana)",
+    "nameHindi": "छोले",
+    "nameTelugu": "కాబూలీ చనా",
+    "nameTamil": "கொண்டைக்கடலை",
+    "category": "Dals & Pulses",
+    "subcategory": "Beans",
+    "unit": "kg",
+    "commonBrands": [
+      "Tata Sampann",
+      "Fortune"
+    ],
+    "popularity": 87,
+    "searchAliases": [
+      "chickpeas",
+      "kabuli chana",
+      "garbanzo"
+    ]
+  },
+  {
+    "id": "moong_whole",
+    "name": "Moong Whole",
+    "nameHindi": "साबुत मूंग",
+    "nameTelugu": "పచ్చ పెసలు",
+    "nameTamil": "பச்சை பயறு",
+    "category": "Dals & Pulses",
+    "subcategory": "Beans",
+    "unit": "kg",
+    "commonBrands": [
+      "Tata Sampann"
+    ],
+    "popularity": 72,
+    "searchAliases": [
+      "whole green gram",
+      "sabut moong"
+    ]
+  },
+  {
+    "id": "basmati_rice",
+    "name": "Basmati Rice",
+    "nameHindi": "बासमती चावल",
+    "nameTelugu": "బాస్మతి బియ్యం",
+    "nameTamil": "பாஸ்மதி அரிசி",
+    "category": "Rice & Flour",
+    "subcategory": "Rice",
+    "unit": "kg",
+    "commonBrands": [
+      "India Gate",
+      "Daawat",
+      "Fortune"
+    ],
+    "popularity": 100,
+    "searchAliases": [
+      "chawal",
+      "rice"
+    ]
+  },
+  {
+    "id": "sona_masoori",
+    "name": "Sona Masoori Rice",
+    "nameHindi": "सोना मसूरी चावल",
+    "nameTelugu": "సోనా మసూరి బియ్యం",
+    "nameTamil": "சோனா மசூரி அரிசி",
+    "category": "Rice & Flour",
+    "subcategory": "Rice",
+    "unit": "kg",
+    "commonBrands": [
+      "24 Mantra",
+      "More"
+    ],
+    "popularity": 80,
+    "searchAliases": [
+      "short grain rice",
+      "everyday rice"
+    ]
+  },
+  {
+    "id": "wheat_flour",
+    "name": "Wheat Flour (Atta)",
+    "nameHindi": "गेहूं का आटा",
+    "nameTelugu": "గోధుమ పిండి",
+    "nameTamil": "கோதுமை மாவு",
+    "category": "Rice & Flour",
+    "subcategory": "Flour",
+    "unit": "kg",
+    "commonBrands": [
+      "Aashirvaad",
+      "Pillsbury",
+      "Fortune"
+    ],
+    "popularity": 100,
+    "searchAliases": [
+      "atta",
+      "gehun atta",
+      "chapati flour"
+    ]
+  },
+  {
+    "id": "maida",
+    "name": "Maida (Refined Flour)",
+    "nameHindi": "मैदा",
+    "nameTelugu": "మైదా",
+    "nameTamil": "மைதா",
+    "category": "Rice & Flour",
+    "subcategory": "Flour",
+    "unit": "kg",
+    "commonBrands": [
+      "Aashirvaad",
+      "Pillsbury"
+    ],
+    "popularity": 70,
+    "searchAliases": [
+      "all purpose flour",
+      "refined flour"
+    ]
+  },
+  {
+    "id": "besan",
+    "name": "Besan (Gram Flour)",
+    "nameHindi": "बेसन",
+    "nameTelugu": "శనగపిండి",
+    "nameTamil": "கடலை மாவு",
+    "category": "Rice & Flour",
+    "subcategory": "Flour",
+    "unit": "kg",
+    "commonBrands": [
+      "Aashirvaad",
+      "Rajdhani"
+    ],
+    "popularity": 82,
+    "searchAliases": [
+      "gram flour",
+      "chickpea flour"
+    ]
+  },
+  {
+    "id": "sooji",
+    "name": "Sooji (Semolina)",
+    "nameHindi": "सूजी",
+    "nameTelugu": "రవ్వ",
+    "nameTamil": "ரவை",
+    "category": "Rice & Flour",
+    "subcategory": "Flour",
+    "unit": "kg",
+    "commonBrands": [
+      "Aashirvaad",
+      "Pillsbury"
+    ],
+    "popularity": 75,
+    "searchAliases": [
+      "rava",
+      "semolina",
+      "suji"
+    ]
+  },
+  {
+    "id": "rice_flour",
+    "name": "Rice Flour",
+    "nameHindi": "चावल का आटा",
+    "nameTelugu": "బియ్యం పిండి",
+    "nameTamil": "அரிசி மாவு",
+    "category": "Rice & Flour",
+    "subcategory": "Flour",
+    "unit": "kg",
+    "commonBrands": [
+      "24 Mantra",
+      "Aashirvaad"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "chawal ka atta"
+    ]
+  },
+  {
+    "id": "poha",
+    "name": "Poha (Flattened Rice)",
+    "nameHindi": "पोहा",
+    "nameTelugu": "అటుకులు",
+    "nameTamil": "அவல்",
+    "category": "Rice & Flour",
+    "subcategory": "Rice",
+    "unit": "kg",
+    "commonBrands": [
+      "Rajdhani",
+      "More"
+    ],
+    "popularity": 68,
+    "searchAliases": [
+      "flattened rice",
+      "chivda",
+      "beaten rice"
+    ]
+  },
+  {
+    "id": "mustard_oil",
+    "name": "Mustard Oil",
+    "nameHindi": "सरसों का तेल",
+    "nameTelugu": "ఆవ నూనె",
+    "nameTamil": "கடுகு எண்ணெய்",
+    "category": "Cooking Oil",
+    "subcategory": "Oil",
+    "unit": "litre",
+    "commonBrands": [
+      "Fortune",
+      "Dhara",
+      "Emami Healthy & Tasty"
+    ],
+    "popularity": 90,
+    "searchAliases": [
+      "sarson ka tel",
+      "kachi ghani"
+    ]
+  },
+  {
+    "id": "sunflower_oil",
+    "name": "Sunflower Oil",
+    "nameHindi": "सूरजमुखी तेल",
+    "nameTelugu": "పొద్దుతిరుగుడు నూనె",
+    "nameTamil": "சூரியகாந்தி எண்ணெய்",
+    "category": "Cooking Oil",
+    "subcategory": "Oil",
+    "unit": "litre",
+    "commonBrands": [
+      "Fortune",
+      "Saffola",
+      "Nature Fresh"
+    ],
+    "popularity": 85,
+    "searchAliases": [
+      "refined oil"
+    ]
+  },
+  {
+    "id": "groundnut_oil",
+    "name": "Groundnut Oil",
+    "nameHindi": "मूंगफली तेल",
+    "nameTelugu": "వేరుశనగ నూనె",
+    "nameTamil": "நிலக்கடலை எண்ணெய்",
+    "category": "Cooking Oil",
+    "subcategory": "Oil",
+    "unit": "litre",
+    "commonBrands": [
+      "Fortune",
+      "Dhara",
+      "Gemini"
+    ],
+    "popularity": 75,
+    "searchAliases": [
+      "peanut oil",
+      "moongphali tel"
+    ]
+  },
+  {
+    "id": "coconut_oil",
+    "name": "Coconut Oil",
+    "nameHindi": "नारियल तेल",
+    "nameTelugu": "కొబ్బరి నూనె",
+    "nameTamil": "தேங்காய் எண்ணெய்",
+    "category": "Cooking Oil",
+    "subcategory": "Oil",
+    "unit": "litre",
+    "commonBrands": [
+      "Parachute",
+      "KLF Coconad",
+      "Coco Soul"
+    ],
+    "popularity": 78,
+    "searchAliases": [
+      "nariyal tel"
+    ]
+  },
+  {
+    "id": "ghee",
+    "name": "Ghee",
+    "nameHindi": "घी",
+    "nameTelugu": "నెయ్యి",
+    "nameTamil": "நெய்",
+    "category": "Cooking Oil",
+    "subcategory": "Ghee",
+    "unit": "kg",
+    "commonBrands": [
+      "Amul",
+      "Patanjali",
+      "Mother Dairy"
+    ],
+    "popularity": 92,
+    "searchAliases": [
+      "desi ghee",
+      "clarified butter"
+    ]
+  },
+  {
+    "id": "saffola_oil",
+    "name": "Saffola Oil",
+    "nameHindi": "सैफोला तेल",
+    "nameTelugu": "సఫోలా నూనె",
+    "nameTamil": "சஃபோலா எண்ணெய்",
+    "category": "Cooking Oil",
+    "subcategory": "Oil",
+    "unit": "litre",
+    "commonBrands": [
+      "Saffola"
+    ],
+    "popularity": 65,
+    "searchAliases": [
+      "saffola gold",
+      "blended oil"
+    ]
+  },
+  {
+    "id": "olive_oil",
+    "name": "Olive Oil",
+    "nameHindi": "जैतून का तेल",
+    "nameTelugu": "ఆలివ్ నూనె",
+    "nameTamil": "ஆலிவ் எண்ணெய்",
+    "category": "Cooking Oil",
+    "subcategory": "Oil",
+    "unit": "litre",
+    "commonBrands": [
+      "Figaro",
+      "Borges",
+      "Del Monte"
+    ],
+    "popularity": 50,
+    "searchAliases": [
+      "extra virgin olive oil"
+    ]
+  },
+  {
+    "id": "turmeric_powder",
+    "name": "Turmeric Powder",
+    "nameHindi": "हल्दी पाउडर",
+    "nameTelugu": "పసుపు",
+    "nameTamil": "மஞ்சள் தூள்",
+    "category": "Spices & Masala",
+    "subcategory": "Ground Spices",
+    "unit": "g",
+    "commonBrands": [
+      "MDH",
+      "Everest",
+      "Tata Sampann"
+    ],
+    "popularity": 98,
+    "searchAliases": [
+      "haldi"
+    ]
+  },
+  {
+    "id": "red_chilli_powder",
+    "name": "Red Chilli Powder",
+    "nameHindi": "लाल मिर्च पाउडर",
+    "nameTelugu": "ఎర్ర మిర్చి పొడి",
+    "nameTamil": "மிளகாய் தூள்",
+    "category": "Spices & Masala",
+    "subcategory": "Ground Spices",
+    "unit": "g",
+    "commonBrands": [
+      "MDH",
+      "Everest",
+      "Catch"
+    ],
+    "popularity": 97,
+    "searchAliases": [
+      "lal mirch",
+      "mirchi powder"
+    ]
+  },
+  {
+    "id": "coriander_powder",
+    "name": "Coriander Powder",
+    "nameHindi": "धनिया पाउडर",
+    "nameTelugu": "ధనియాల పొడి",
+    "nameTamil": "கொத்தமல்லி தூள்",
+    "category": "Spices & Masala",
+    "subcategory": "Ground Spices",
+    "unit": "g",
+    "commonBrands": [
+      "MDH",
+      "Everest",
+      "Catch"
+    ],
+    "popularity": 95,
+    "searchAliases": [
+      "dhaniya powder"
+    ]
+  },
+  {
+    "id": "cumin_powder",
+    "name": "Cumin Powder",
+    "nameHindi": "जीरा पाउडर",
+    "nameTelugu": "జీలకర్ర పొడి",
+    "nameTamil": "சீரகத் தூள்",
+    "category": "Spices & Masala",
+    "subcategory": "Ground Spices",
+    "unit": "g",
+    "commonBrands": [
+      "MDH",
+      "Everest"
+    ],
+    "popularity": 90,
+    "searchAliases": [
+      "jeera powder"
+    ]
+  },
+  {
+    "id": "garam_masala",
+    "name": "Garam Masala",
+    "nameHindi": "गरम मसाला",
+    "nameTelugu": "గరం మసాలా",
+    "nameTamil": "கரம் மசாலா",
+    "category": "Spices & Masala",
+    "subcategory": "Blended Spices",
+    "unit": "g",
+    "commonBrands": [
+      "MDH",
+      "Everest",
+      "Catch"
+    ],
+    "popularity": 92,
+    "searchAliases": [
+      "mixed spice"
+    ]
+  },
+  {
+    "id": "cumin_seeds",
+    "name": "Cumin Seeds",
+    "nameHindi": "जीरा",
+    "nameTelugu": "జీలకర్ర",
+    "nameTamil": "சீரகம்",
+    "category": "Spices & Masala",
+    "subcategory": "Whole Spices",
+    "unit": "g",
+    "commonBrands": [
+      "MDH",
+      "Tata Sampann"
+    ],
+    "popularity": 88,
+    "searchAliases": [
+      "jeera",
+      "sabut jeera"
+    ]
+  },
+  {
+    "id": "mustard_seeds",
+    "name": "Mustard Seeds",
+    "nameHindi": "राई",
+    "nameTelugu": "ఆవాలు",
+    "nameTamil": "கடுகு",
+    "category": "Spices & Masala",
+    "subcategory": "Whole Spices",
+    "unit": "g",
+    "commonBrands": [
+      "MDH",
+      "Catch"
+    ],
+    "popularity": 80,
+    "searchAliases": [
+      "rai",
+      "sarson"
+    ]
+  },
+  {
+    "id": "chana_masala",
+    "name": "Chana Masala",
+    "nameHindi": "चना मसाला",
+    "nameTelugu": "చనా మసాలా",
+    "nameTamil": "சன்னா மசாலா",
+    "category": "Spices & Masala",
+    "subcategory": "Blended Spices",
+    "unit": "g",
+    "commonBrands": [
+      "MDH",
+      "Everest"
+    ],
+    "popularity": 78,
+    "searchAliases": [
+      "chole masala"
+    ]
+  },
+  {
+    "id": "kitchen_king",
+    "name": "Kitchen King Masala",
+    "nameHindi": "किचन किंग मसाला",
+    "nameTelugu": "కిచెన్ కింగ్ మసాలా",
+    "nameTamil": "கிச்சன் கிங் மசாலா",
+    "category": "Spices & Masala",
+    "subcategory": "Blended Spices",
+    "unit": "g",
+    "commonBrands": [
+      "MDH",
+      "Everest"
+    ],
+    "popularity": 75,
+    "searchAliases": [
+      "sabji masala"
+    ]
+  },
+  {
+    "id": "pav_bhaji_masala",
+    "name": "Pav Bhaji Masala",
+    "nameHindi": "पाव भाजी मसाला",
+    "nameTelugu": "పావ్ భాజీ మసాలా",
+    "nameTamil": "பாவ் பாஜி மசாலா",
+    "category": "Spices & Masala",
+    "subcategory": "Blended Spices",
+    "unit": "g",
+    "commonBrands": [
+      "MDH",
+      "Everest"
+    ],
+    "popularity": 72,
+    "searchAliases": []
+  },
+  {
+    "id": "biryani_masala",
+    "name": "Biryani Masala",
+    "nameHindi": "बिरयानी मसाला",
+    "nameTelugu": "బిర్యానీ మసాలా",
+    "nameTamil": "பிரியாணி மசாலா",
+    "category": "Spices & Masala",
+    "subcategory": "Blended Spices",
+    "unit": "g",
+    "commonBrands": [
+      "MDH",
+      "Everest",
+      "Catch"
+    ],
+    "popularity": 73,
+    "searchAliases": [
+      "pulao masala"
+    ]
+  },
+  {
+    "id": "black_pepper",
+    "name": "Black Pepper",
+    "nameHindi": "काली मिर्च",
+    "nameTelugu": "నల్ల మిరియాలు",
+    "nameTamil": "மிளகு",
+    "category": "Spices & Masala",
+    "subcategory": "Whole Spices",
+    "unit": "g",
+    "commonBrands": [
+      "Catch",
+      "MDH"
+    ],
+    "popularity": 70,
+    "searchAliases": [
+      "kali mirch"
+    ]
+  },
+  {
+    "id": "cinnamon",
+    "name": "Cinnamon Sticks",
+    "nameHindi": "दालचीनी",
+    "nameTelugu": "దాల్చిన చెక్క",
+    "nameTamil": "பட்டை",
+    "category": "Spices & Masala",
+    "subcategory": "Whole Spices",
+    "unit": "g",
+    "commonBrands": [
+      "Catch",
+      "MDH"
+    ],
+    "popularity": 65,
+    "searchAliases": [
+      "dalchini"
+    ]
+  },
+  {
+    "id": "cloves",
+    "name": "Cloves",
+    "nameHindi": "लौंग",
+    "nameTelugu": "లవంగాలు",
+    "nameTamil": "கிராம்பு",
+    "category": "Spices & Masala",
+    "subcategory": "Whole Spices",
+    "unit": "g",
+    "commonBrands": [
+      "Catch",
+      "MDH"
+    ],
+    "popularity": 63,
+    "searchAliases": [
+      "laung"
+    ]
+  },
+  {
+    "id": "cardamom",
+    "name": "Green Cardamom",
+    "nameHindi": "हरी इलायची",
+    "nameTelugu": "ఏలకులు",
+    "nameTamil": "ஏலக்காய்",
+    "category": "Spices & Masala",
+    "subcategory": "Whole Spices",
+    "unit": "g",
+    "commonBrands": [
+      "Catch",
+      "MDH"
+    ],
+    "popularity": 68,
+    "searchAliases": [
+      "elaichi",
+      "chhoti elaichi"
+    ]
+  },
+  {
+    "id": "bay_leaves",
+    "name": "Bay Leaves",
+    "nameHindi": "तेज पत्ता",
+    "nameTelugu": "బిర్యానీ ఆకు",
+    "nameTamil": "பிரியாணி இலை",
+    "category": "Spices & Masala",
+    "subcategory": "Whole Spices",
+    "unit": "g",
+    "commonBrands": [
+      "Catch",
+      "MDH"
+    ],
+    "popularity": 60,
+    "searchAliases": [
+      "tej patta"
+    ]
+  },
+  {
+    "id": "ajwain",
+    "name": "Ajwain (Carom Seeds)",
+    "nameHindi": "अजवाइन",
+    "nameTelugu": "వాము",
+    "nameTamil": "ஓமம்",
+    "category": "Spices & Masala",
+    "subcategory": "Whole Spices",
+    "unit": "g",
+    "commonBrands": [
+      "Catch",
+      "MDH"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "carom seeds"
+    ]
+  },
+  {
+    "id": "hing",
+    "name": "Hing (Asafoetida)",
+    "nameHindi": "हींग",
+    "nameTelugu": "ఇంగువ",
+    "nameTamil": "பெருங்காயம்",
+    "category": "Spices & Masala",
+    "subcategory": "Ground Spices",
+    "unit": "g",
+    "commonBrands": [
+      "LG",
+      "Vandevi",
+      "Catch"
+    ],
+    "popularity": 70,
+    "searchAliases": [
+      "asafoetida",
+      "heeng"
+    ]
+  },
+  {
+    "id": "salt",
+    "name": "Salt",
+    "nameHindi": "नमक",
+    "nameTelugu": "ఉప్పు",
+    "nameTamil": "உப்பு",
+    "category": "Essentials",
+    "subcategory": "Salt & Sugar",
+    "unit": "kg",
+    "commonBrands": [
+      "Tata Salt",
+      "Catch",
+      "Aashirvaad"
+    ],
+    "popularity": 100,
+    "searchAliases": [
+      "namak",
+      "table salt",
+      "iodised salt"
+    ]
+  },
+  {
+    "id": "sugar",
+    "name": "Sugar",
+    "nameHindi": "चीनी",
+    "nameTelugu": "చక్కెర",
+    "nameTamil": "சர்க்கரை",
+    "category": "Essentials",
+    "subcategory": "Salt & Sugar",
+    "unit": "kg",
+    "commonBrands": [
+      "Uttam",
+      "Dhampur Green"
+    ],
+    "popularity": 98,
+    "searchAliases": [
+      "cheeni",
+      "shakkar"
+    ]
+  },
+  {
+    "id": "jaggery",
+    "name": "Jaggery (Gur)",
+    "nameHindi": "गुड़",
+    "nameTelugu": "బెల్లం",
+    "nameTamil": "வெல்லம்",
+    "category": "Essentials",
+    "subcategory": "Salt & Sugar",
+    "unit": "kg",
+    "commonBrands": [
+      "Patanjali",
+      "24 Mantra"
+    ],
+    "popularity": 60,
+    "searchAliases": [
+      "gur",
+      "gud"
+    ]
+  },
+  {
+    "id": "tea",
+    "name": "Tea (Chai Patti)",
+    "nameHindi": "चाय पत्ती",
+    "nameTelugu": "టీ ఆకులు",
+    "nameTamil": "தேயிலை",
+    "category": "Beverages",
+    "subcategory": "Tea & Coffee",
+    "unit": "g",
+    "commonBrands": [
+      "Tata Tea",
+      "Red Label",
+      "Wagh Bakri",
+      "Taj Mahal"
+    ],
+    "popularity": 100,
+    "searchAliases": [
+      "chai",
+      "tea leaves",
+      "chai patti"
+    ]
+  },
+  {
+    "id": "coffee",
+    "name": "Coffee Powder",
+    "nameHindi": "कॉफ़ी",
+    "nameTelugu": "కాఫీ పొడి",
+    "nameTamil": "காபி தூள்",
+    "category": "Beverages",
+    "subcategory": "Tea & Coffee",
+    "unit": "g",
+    "commonBrands": [
+      "Nescafe",
+      "Bru",
+      "Continental"
+    ],
+    "popularity": 70,
+    "searchAliases": [
+      "instant coffee",
+      "filter coffee",
+      "kaapi"
+    ]
+  },
+  {
+    "id": "milk",
+    "name": "Milk",
+    "nameHindi": "दूध",
+    "nameTelugu": "పాలు",
+    "nameTamil": "பால்",
+    "category": "Dairy",
+    "subcategory": "Milk",
+    "unit": "litre",
+    "commonBrands": [
+      "Amul",
+      "Mother Dairy",
+      "Nandini"
+    ],
+    "popularity": 100,
+    "searchAliases": [
+      "doodh",
+      "full cream milk",
+      "toned milk"
+    ]
+  },
+  {
+    "id": "curd",
+    "name": "Curd (Dahi)",
+    "nameHindi": "दही",
+    "nameTelugu": "పెరుగు",
+    "nameTamil": "தயிர்",
+    "category": "Dairy",
+    "subcategory": "Curd",
+    "unit": "kg",
+    "commonBrands": [
+      "Amul",
+      "Mother Dairy",
+      "Nestle"
+    ],
+    "popularity": 90,
+    "searchAliases": [
+      "yogurt",
+      "dahi"
+    ]
+  },
+  {
+    "id": "paneer",
+    "name": "Paneer",
+    "nameHindi": "पनीर",
+    "nameTelugu": "పనీర్",
+    "nameTamil": "பன்னீர்",
+    "category": "Dairy",
+    "subcategory": "Cheese & Paneer",
+    "unit": "g",
+    "commonBrands": [
+      "Amul",
+      "Mother Dairy",
+      "Verka"
+    ],
+    "popularity": 88,
+    "searchAliases": [
+      "cottage cheese",
+      "fresh paneer"
+    ]
+  },
+  {
+    "id": "butter",
+    "name": "Butter",
+    "nameHindi": "मक्खन",
+    "nameTelugu": "వెన్న",
+    "nameTamil": "வெண்ணெய்",
+    "category": "Dairy",
+    "subcategory": "Butter",
+    "unit": "g",
+    "commonBrands": [
+      "Amul",
+      "Britannia",
+      "Mother Dairy"
+    ],
+    "popularity": 82,
+    "searchAliases": [
+      "makhan",
+      "amul butter"
+    ]
+  },
+  {
+    "id": "cheese",
+    "name": "Cheese Slices",
+    "nameHindi": "चीज़",
+    "nameTelugu": "చీజ్",
+    "nameTamil": "சீஸ்",
+    "category": "Dairy",
+    "subcategory": "Cheese & Paneer",
+    "unit": "g",
+    "commonBrands": [
+      "Amul",
+      "Britannia",
+      "Gowardhan"
+    ],
+    "popularity": 65,
+    "searchAliases": [
+      "processed cheese"
+    ]
+  },
+  {
+    "id": "cream",
+    "name": "Fresh Cream",
+    "nameHindi": "क्रीम",
+    "nameTelugu": "క్రీమ్",
+    "nameTamil": "கிரீம்",
+    "category": "Dairy",
+    "subcategory": "Cream",
+    "unit": "ml",
+    "commonBrands": [
+      "Amul",
+      "Milky Mist"
+    ],
+    "popularity": 50,
+    "searchAliases": [
+      "malai"
+    ]
+  },
+  {
+    "id": "onion",
+    "name": "Onion",
+    "nameHindi": "प्याज",
+    "nameTelugu": "ఉల్లిపాయ",
+    "nameTamil": "வெங்காயம்",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 100,
+    "searchAliases": [
+      "pyaaz",
+      "kanda"
+    ]
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "nameHindi": "टमाटर",
+    "nameTelugu": "టమాటో",
+    "nameTamil": "தக்காளி",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 100,
+    "searchAliases": [
+      "tamatar"
+    ]
+  },
+  {
+    "id": "potato",
+    "name": "Potato",
+    "nameHindi": "आलू",
+    "nameTelugu": "బంగాళదుంప",
+    "nameTamil": "உருளைக்கிழங்கு",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 100,
+    "searchAliases": [
+      "aloo",
+      "batata"
+    ]
+  },
+  {
+    "id": "green_chilli",
+    "name": "Green Chilli",
+    "nameHindi": "हरी मिर्च",
+    "nameTelugu": "పచ్చి మిర్చి",
+    "nameTamil": "பச்சை மிளகாய்",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "g",
+    "commonBrands": [],
+    "popularity": 90,
+    "searchAliases": [
+      "hari mirch"
+    ]
+  },
+  {
+    "id": "ginger",
+    "name": "Ginger",
+    "nameHindi": "अदरक",
+    "nameTelugu": "అల్లం",
+    "nameTamil": "இஞ்சி",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "g",
+    "commonBrands": [],
+    "popularity": 88,
+    "searchAliases": [
+      "adrak"
+    ]
+  },
+  {
+    "id": "garlic",
+    "name": "Garlic",
+    "nameHindi": "लहसुन",
+    "nameTelugu": "వెల్లుల్లి",
+    "nameTamil": "பூண்டு",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "g",
+    "commonBrands": [],
+    "popularity": 87,
+    "searchAliases": [
+      "lahsun"
+    ]
+  },
+  {
+    "id": "coriander_leaves",
+    "name": "Coriander Leaves",
+    "nameHindi": "हरा धनिया",
+    "nameTelugu": "కొత్తిమీర",
+    "nameTamil": "கொத்தமல்லி",
+    "category": "Vegetables",
+    "subcategory": "Leafy Greens",
+    "unit": "bunch",
+    "commonBrands": [],
+    "popularity": 85,
+    "searchAliases": [
+      "hara dhaniya",
+      "cilantro"
+    ]
+  },
+  {
+    "id": "spinach",
+    "name": "Spinach (Palak)",
+    "nameHindi": "पालक",
+    "nameTelugu": "పాలకూర",
+    "nameTamil": "பசலைக்கீரை",
+    "category": "Vegetables",
+    "subcategory": "Leafy Greens",
+    "unit": "bunch",
+    "commonBrands": [],
+    "popularity": 78,
+    "searchAliases": [
+      "palak"
+    ]
+  },
+  {
+    "id": "cauliflower",
+    "name": "Cauliflower",
+    "nameHindi": "फूलगोभी",
+    "nameTelugu": "గోబీ",
+    "nameTamil": "காலிஃபிளவர்",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "piece",
+    "commonBrands": [],
+    "popularity": 75,
+    "searchAliases": [
+      "gobi",
+      "phool gobi"
+    ]
+  },
+  {
+    "id": "cabbage",
+    "name": "Cabbage",
+    "nameHindi": "पत्तागोभी",
+    "nameTelugu": "క్యాబేజీ",
+    "nameTamil": "முட்டைகோஸ்",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "piece",
+    "commonBrands": [],
+    "popularity": 68,
+    "searchAliases": [
+      "patta gobi",
+      "band gobi"
+    ]
+  },
+  {
+    "id": "capsicum",
+    "name": "Capsicum",
+    "nameHindi": "शिमला मिर्च",
+    "nameTelugu": "క్యాప్సికమ్",
+    "nameTamil": "குடை மிளகாய்",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 65,
+    "searchAliases": [
+      "shimla mirch",
+      "bell pepper"
+    ]
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "nameHindi": "गाजर",
+    "nameTelugu": "క్యారెట్",
+    "nameTamil": "கேரட்",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 70,
+    "searchAliases": [
+      "gajar"
+    ]
+  },
+  {
+    "id": "beans",
+    "name": "French Beans",
+    "nameHindi": "फ्रेंच बीन्स",
+    "nameTelugu": "చిక్కుడుకాయలు",
+    "nameTamil": "பீன்ஸ்",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 60,
+    "searchAliases": [
+      "green beans"
+    ]
+  },
+  {
+    "id": "lady_finger",
+    "name": "Lady Finger (Bhindi)",
+    "nameHindi": "भिंडी",
+    "nameTelugu": "బెండకాయ",
+    "nameTamil": "வெண்டைக்காய்",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 72,
+    "searchAliases": [
+      "bhindi",
+      "okra"
+    ]
+  },
+  {
+    "id": "brinjal",
+    "name": "Brinjal",
+    "nameHindi": "बैंगन",
+    "nameTelugu": "వంకాయ",
+    "nameTamil": "கத்தரிக்காய்",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 65,
+    "searchAliases": [
+      "baingan",
+      "eggplant"
+    ]
+  },
+  {
+    "id": "cucumber",
+    "name": "Cucumber",
+    "nameHindi": "खीरा",
+    "nameTelugu": "దోసకాయ",
+    "nameTamil": "வெள்ளரிக்காய்",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 60,
+    "searchAliases": [
+      "kheera"
+    ]
+  },
+  {
+    "id": "peas",
+    "name": "Green Peas",
+    "nameHindi": "मटर",
+    "nameTelugu": "బఠానీలు",
+    "nameTamil": "பட்டாணி",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 72,
+    "searchAliases": [
+      "matar",
+      "hara matar"
+    ]
+  },
+  {
+    "id": "lemon",
+    "name": "Lemon",
+    "nameHindi": "नींबू",
+    "nameTelugu": "నిమ్మకాయ",
+    "nameTamil": "எலுமிச்சை",
+    "category": "Vegetables",
+    "subcategory": "Everyday Vegetables",
+    "unit": "piece",
+    "commonBrands": [],
+    "popularity": 80,
+    "searchAliases": [
+      "nimbu",
+      "lime"
+    ]
+  },
+  {
+    "id": "curry_leaves",
+    "name": "Curry Leaves",
+    "nameHindi": "करी पत्ता",
+    "nameTelugu": "కరివేపాకు",
+    "nameTamil": "கறிவேப்பிலை",
+    "category": "Vegetables",
+    "subcategory": "Herbs",
+    "unit": "bunch",
+    "commonBrands": [],
+    "popularity": 70,
+    "searchAliases": [
+      "kadi patta",
+      "meetha neem"
+    ]
+  },
+  {
+    "id": "mint_leaves",
+    "name": "Mint Leaves",
+    "nameHindi": "पुदीना",
+    "nameTelugu": "పుదీనా",
+    "nameTamil": "புதினா",
+    "category": "Vegetables",
+    "subcategory": "Herbs",
+    "unit": "bunch",
+    "commonBrands": [],
+    "popularity": 65,
+    "searchAliases": [
+      "pudina"
+    ]
+  },
+  {
+    "id": "banana",
+    "name": "Banana",
+    "nameHindi": "केला",
+    "nameTelugu": "అరటిపండు",
+    "nameTamil": "வாழைப்பழம்",
+    "category": "Fruits",
+    "subcategory": "Everyday Fruits",
+    "unit": "dozen",
+    "commonBrands": [],
+    "popularity": 90,
+    "searchAliases": [
+      "kela"
+    ]
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "nameHindi": "सेब",
+    "nameTelugu": "ఆపిల్",
+    "nameTamil": "ஆப்பிள்",
+    "category": "Fruits",
+    "subcategory": "Everyday Fruits",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 85,
+    "searchAliases": [
+      "seb"
+    ]
+  },
+  {
+    "id": "mango",
+    "name": "Mango",
+    "nameHindi": "आम",
+    "nameTelugu": "మామిడి పండు",
+    "nameTamil": "மாம்பழம்",
+    "category": "Fruits",
+    "subcategory": "Seasonal Fruits",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 80,
+    "searchAliases": [
+      "aam",
+      "alphonso"
+    ]
+  },
+  {
+    "id": "grapes",
+    "name": "Grapes",
+    "nameHindi": "अंगूर",
+    "nameTelugu": "ద్రాక్ష",
+    "nameTamil": "திராட்சை",
+    "category": "Fruits",
+    "subcategory": "Everyday Fruits",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 65,
+    "searchAliases": [
+      "angoor"
+    ]
+  },
+  {
+    "id": "papaya",
+    "name": "Papaya",
+    "nameHindi": "पपीता",
+    "nameTelugu": "బొప్పాయి",
+    "nameTamil": "பப்பாளி",
+    "category": "Fruits",
+    "subcategory": "Everyday Fruits",
+    "unit": "piece",
+    "commonBrands": [],
+    "popularity": 55,
+    "searchAliases": [
+      "papita"
+    ]
+  },
+  {
+    "id": "pomegranate",
+    "name": "Pomegranate",
+    "nameHindi": "अनार",
+    "nameTelugu": "దానిమ్మ",
+    "nameTamil": "மாதுளை",
+    "category": "Fruits",
+    "subcategory": "Everyday Fruits",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 60,
+    "searchAliases": [
+      "anaar"
+    ]
+  },
+  {
+    "id": "watermelon",
+    "name": "Watermelon",
+    "nameHindi": "तरबूज",
+    "nameTelugu": "పుచ్చకాయ",
+    "nameTamil": "தர்பூசணி",
+    "category": "Fruits",
+    "subcategory": "Seasonal Fruits",
+    "unit": "piece",
+    "commonBrands": [],
+    "popularity": 55,
+    "searchAliases": [
+      "tarbooz"
+    ]
+  },
+  {
+    "id": "orange",
+    "name": "Orange",
+    "nameHindi": "संतरा",
+    "nameTelugu": "నారింజ",
+    "nameTamil": "ஆரஞ்சு",
+    "category": "Fruits",
+    "subcategory": "Everyday Fruits",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 68,
+    "searchAliases": [
+      "santra",
+      "narangi"
+    ]
+  },
+  {
+    "id": "guava",
+    "name": "Guava",
+    "nameHindi": "अमरूद",
+    "nameTelugu": "జామ",
+    "nameTamil": "கொய்யா",
+    "category": "Fruits",
+    "subcategory": "Everyday Fruits",
+    "unit": "kg",
+    "commonBrands": [],
+    "popularity": 58,
+    "searchAliases": [
+      "amrud"
+    ]
+  },
+  {
+    "id": "tomato_ketchup",
+    "name": "Tomato Ketchup",
+    "nameHindi": "टोमैटो केचप",
+    "nameTelugu": "టొమాటో కెచప్",
+    "nameTamil": "தக்காளி கெட்ச்அப்",
+    "category": "Sauces & Condiments",
+    "subcategory": "Ketchup",
+    "unit": "g",
+    "commonBrands": [
+      "Kissan",
+      "Maggi",
+      "Del Monte"
+    ],
+    "popularity": 75,
+    "searchAliases": [
+      "ketchup",
+      "sauce"
+    ]
+  },
+  {
+    "id": "soy_sauce",
+    "name": "Soy Sauce",
+    "nameHindi": "सोया सॉस",
+    "nameTelugu": "సోయా సాస్",
+    "nameTamil": "சோயா சாஸ்",
+    "category": "Sauces & Condiments",
+    "subcategory": "Sauces",
+    "unit": "ml",
+    "commonBrands": [
+      "Ching's",
+      "Knorr"
+    ],
+    "popularity": 50,
+    "searchAliases": []
+  },
+  {
+    "id": "vinegar",
+    "name": "Vinegar",
+    "nameHindi": "सिरका",
+    "nameTelugu": "వినెగర్",
+    "nameTamil": "வினிகர்",
+    "category": "Sauces & Condiments",
+    "subcategory": "Condiments",
+    "unit": "ml",
+    "commonBrands": [
+      "Tops",
+      "Dabur"
+    ],
+    "popularity": 45,
+    "searchAliases": [
+      "sirka"
+    ]
+  },
+  {
+    "id": "pickle_mango",
+    "name": "Mango Pickle",
+    "nameHindi": "आम का अचार",
+    "nameTelugu": "ఆవకాయ",
+    "nameTamil": "மாங்காய் ஊறுகாய்",
+    "category": "Sauces & Condiments",
+    "subcategory": "Pickles",
+    "unit": "g",
+    "commonBrands": [
+      "Mother's Recipe",
+      "Priya",
+      "National"
+    ],
+    "popularity": 72,
+    "searchAliases": [
+      "aam ka achaar",
+      "achaar"
+    ]
+  },
+  {
+    "id": "pickle_mixed",
+    "name": "Mixed Pickle",
+    "nameHindi": "मिक्स अचार",
+    "nameTelugu": "మిక్స్ పచ్చడి",
+    "nameTamil": "கலப்பு ஊறுகாய்",
+    "category": "Sauces & Condiments",
+    "subcategory": "Pickles",
+    "unit": "g",
+    "commonBrands": [
+      "Mother's Recipe",
+      "Priya"
+    ],
+    "popularity": 68,
+    "searchAliases": [
+      "mix achaar"
+    ]
+  },
+  {
+    "id": "tamarind",
+    "name": "Tamarind Paste",
+    "nameHindi": "इमली",
+    "nameTelugu": "చింతపండు",
+    "nameTamil": "புளி",
+    "category": "Sauces & Condiments",
+    "subcategory": "Pastes",
+    "unit": "g",
+    "commonBrands": [
+      "Maggi",
+      "Tops"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "imli"
+    ]
+  },
+  {
+    "id": "ginger_garlic_paste",
+    "name": "Ginger Garlic Paste",
+    "nameHindi": "अदरक लहसुन पेस्ट",
+    "nameTelugu": "అల్లం వెల్లుల్లి పేస్ట్",
+    "nameTamil": "இஞ்சி பூண்டு விழுது",
+    "category": "Sauces & Condiments",
+    "subcategory": "Pastes",
+    "unit": "g",
+    "commonBrands": [
+      "Dabur",
+      "Sil",
+      "Eastern"
+    ],
+    "popularity": 70,
+    "searchAliases": [
+      "adrak lahsun paste"
+    ]
+  },
+  {
+    "id": "maggi_noodles",
+    "name": "Maggi Noodles",
+    "nameHindi": "मैगी",
+    "nameTelugu": "మ్యాగీ",
+    "nameTamil": "மேகி",
+    "category": "Snacks & Instant",
+    "subcategory": "Instant Noodles",
+    "unit": "pack",
+    "commonBrands": [
+      "Maggi",
+      "Yippee",
+      "Top Ramen"
+    ],
+    "popularity": 85,
+    "searchAliases": [
+      "instant noodles",
+      "2 minute noodles"
+    ]
+  },
+  {
+    "id": "biscuits_parle",
+    "name": "Parle-G Biscuits",
+    "nameHindi": "पारले-जी बिस्किट",
+    "nameTelugu": "పార్లే-జీ బిస్కెట్లు",
+    "nameTamil": "பார்லே-ஜி பிஸ்கட்",
+    "category": "Snacks & Instant",
+    "subcategory": "Biscuits",
+    "unit": "pack",
+    "commonBrands": [
+      "Parle"
+    ],
+    "popularity": 90,
+    "searchAliases": [
+      "glucose biscuits",
+      "parle g"
+    ]
+  },
+  {
+    "id": "biscuits_marie",
+    "name": "Marie Gold Biscuits",
+    "nameHindi": "मैरी गोल्ड बिस्किट",
+    "nameTelugu": "మేరీ గోల్డ్ బిస్కెట్లు",
+    "nameTamil": "மேரி கோல்ட் பிஸ்கட்",
+    "category": "Snacks & Instant",
+    "subcategory": "Biscuits",
+    "unit": "pack",
+    "commonBrands": [
+      "Britannia"
+    ],
+    "popularity": 78,
+    "searchAliases": [
+      "marie biscuit"
+    ]
+  },
+  {
+    "id": "namkeen_mixture",
+    "name": "Namkeen Mixture",
+    "nameHindi": "नमकीन",
+    "nameTelugu": "మిక్స్చర్",
+    "nameTamil": "மிக்ஸ்சர்",
+    "category": "Snacks & Instant",
+    "subcategory": "Namkeen",
+    "unit": "g",
+    "commonBrands": [
+      "Haldiram's",
+      "Bikaner"
+    ],
+    "popularity": 72,
+    "searchAliases": [
+      "mixture",
+      "farsan"
+    ]
+  },
+  {
+    "id": "chips",
+    "name": "Potato Chips",
+    "nameHindi": "चिप्स",
+    "nameTelugu": "చిప్స్",
+    "nameTamil": "சிப்ஸ்",
+    "category": "Snacks & Instant",
+    "subcategory": "Chips",
+    "unit": "g",
+    "commonBrands": [
+      "Lay's",
+      "Uncle Chips",
+      "Kurkure"
+    ],
+    "popularity": 70,
+    "searchAliases": [
+      "aloo chips",
+      "wafers"
+    ]
+  },
+  {
+    "id": "bread",
+    "name": "Bread",
+    "nameHindi": "ब्रेड",
+    "nameTelugu": "బ్రెడ్",
+    "nameTamil": "பிரெட்",
+    "category": "Snacks & Instant",
+    "subcategory": "Bakery",
+    "unit": "pack",
+    "commonBrands": [
+      "Britannia",
+      "Harvest Gold",
+      "Modern"
+    ],
+    "popularity": 85,
+    "searchAliases": [
+      "white bread",
+      "brown bread"
+    ]
+  },
+  {
+    "id": "pav",
+    "name": "Pav (Bread Rolls)",
+    "nameHindi": "पाव",
+    "nameTelugu": "పావ్",
+    "nameTamil": "பாவ்",
+    "category": "Snacks & Instant",
+    "subcategory": "Bakery",
+    "unit": "pack",
+    "commonBrands": [
+      "Harvest Gold",
+      "Modern"
+    ],
+    "popularity": 65,
+    "searchAliases": [
+      "pav bread",
+      "ladi pav"
+    ]
+  },
+  {
+    "id": "rusk",
+    "name": "Rusk",
+    "nameHindi": "रस्क",
+    "nameTelugu": "రస్క్",
+    "nameTamil": "ரஸ்க்",
+    "category": "Snacks & Instant",
+    "subcategory": "Bakery",
+    "unit": "g",
+    "commonBrands": [
+      "Britannia",
+      "Parle"
+    ],
+    "popularity": 60,
+    "searchAliases": [
+      "toast",
+      "suji rusk"
+    ]
+  },
+  {
+    "id": "vermicelli",
+    "name": "Vermicelli (Sevai)",
+    "nameHindi": "सेवई",
+    "nameTelugu": "సేమియా",
+    "nameTamil": "சேமியா",
+    "category": "Snacks & Instant",
+    "subcategory": "Instant",
+    "unit": "g",
+    "commonBrands": [
+      "MTR",
+      "Bambino"
+    ],
+    "popularity": 58,
+    "searchAliases": [
+      "sewai",
+      "seviyan"
+    ]
+  },
+  {
+    "id": "ready_mix_idli",
+    "name": "Idli/Dosa Mix",
+    "nameHindi": "इडली/डोसा मिक्स",
+    "nameTelugu": "ఇడ్లీ/దోశ మిక్స్",
+    "nameTamil": "இட்லி/தோசை மிக்ஸ்",
+    "category": "Snacks & Instant",
+    "subcategory": "Ready Mixes",
+    "unit": "g",
+    "commonBrands": [
+      "MTR",
+      "Gits",
+      "Aashirvaad"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "idli batter",
+      "dosa batter",
+      "instant idli"
+    ]
+  },
+  {
+    "id": "ready_mix_upma",
+    "name": "Upma Mix",
+    "nameHindi": "उपमा मिक्स",
+    "nameTelugu": "ఉప్మా మిక్స్",
+    "nameTamil": "உப்புமா மிக்ஸ்",
+    "category": "Snacks & Instant",
+    "subcategory": "Ready Mixes",
+    "unit": "g",
+    "commonBrands": [
+      "MTR",
+      "Gits"
+    ],
+    "popularity": 50,
+    "searchAliases": [
+      "instant upma"
+    ]
+  },
+  {
+    "id": "ready_mix_gulab_jamun",
+    "name": "Gulab Jamun Mix",
+    "nameHindi": "गुलाब जामुन मिक्स",
+    "nameTelugu": "గులాబ్ జామూన్ మిక్స్",
+    "nameTamil": "குலாப் ஜாமூன் மிக்ஸ்",
+    "category": "Snacks & Instant",
+    "subcategory": "Ready Mixes",
+    "unit": "g",
+    "commonBrands": [
+      "Gits",
+      "MTR",
+      "Aashirvaad"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "instant gulab jamun"
+    ]
+  },
+  {
+    "id": "detergent_powder",
+    "name": "Detergent Powder",
+    "nameHindi": "डिटर्जेंट पाउडर",
+    "nameTelugu": "డిటర్జెంట్ పౌడర్",
+    "nameTamil": "சலவை தூள்",
+    "category": "Cleaning",
+    "subcategory": "Laundry",
+    "unit": "kg",
+    "commonBrands": [
+      "Surf Excel",
+      "Ariel",
+      "Tide",
+      "Nirma"
+    ],
+    "popularity": 90,
+    "searchAliases": [
+      "washing powder",
+      "kapde dhone ka powder"
+    ]
+  },
+  {
+    "id": "detergent_liquid",
+    "name": "Liquid Detergent",
+    "nameHindi": "लिक्विड डिटर्जेंट",
+    "nameTelugu": "లిక్విడ్ డిటర్జెంట్",
+    "nameTamil": "திரவ சலவை",
+    "category": "Cleaning",
+    "subcategory": "Laundry",
+    "unit": "ml",
+    "commonBrands": [
+      "Surf Excel",
+      "Ariel"
+    ],
+    "popularity": 65,
+    "searchAliases": [
+      "washing liquid"
+    ]
+  },
+  {
+    "id": "dish_wash",
+    "name": "Dish Wash Liquid",
+    "nameHindi": "बर्तन धोने का साबुन",
+    "nameTelugu": "గిన్నెలు కడిగే లిక్విడ్",
+    "nameTamil": "பாத்திரம் கழுவும் திரவம்",
+    "category": "Cleaning",
+    "subcategory": "Kitchen",
+    "unit": "ml",
+    "commonBrands": [
+      "Vim",
+      "Pril",
+      "Exo"
+    ],
+    "popularity": 88,
+    "searchAliases": [
+      "dishwash",
+      "bartan dhone ka"
+    ]
+  },
+  {
+    "id": "dish_wash_bar",
+    "name": "Dish Wash Bar",
+    "nameHindi": "बर्तन साबुन बार",
+    "nameTelugu": "గిన్నెల సబ్బు",
+    "nameTamil": "பாத்திரம் கழுவும் சோப்",
+    "category": "Cleaning",
+    "subcategory": "Kitchen",
+    "unit": "piece",
+    "commonBrands": [
+      "Vim",
+      "Exo"
+    ],
+    "popularity": 82,
+    "searchAliases": [
+      "bartan soap"
+    ]
+  },
+  {
+    "id": "floor_cleaner",
+    "name": "Floor Cleaner",
+    "nameHindi": "फ्लोर क्लीनर",
+    "nameTelugu": "ఫ్లోర్ క్లీనర్",
+    "nameTamil": "தரை சுத்தம் செய்யும் திரவம்",
+    "category": "Cleaning",
+    "subcategory": "Floor",
+    "unit": "ml",
+    "commonBrands": [
+      "Lizol",
+      "Harpic",
+      "Domex"
+    ],
+    "popularity": 78,
+    "searchAliases": [
+      "phenyl",
+      "floor wash"
+    ]
+  },
+  {
+    "id": "toilet_cleaner",
+    "name": "Toilet Cleaner",
+    "nameHindi": "टॉयलेट क्लीनर",
+    "nameTelugu": "టాయిలెట్ క్లీనర్",
+    "nameTamil": "கழிவறை சுத்தம் செய்யும் திரவம்",
+    "category": "Cleaning",
+    "subcategory": "Bathroom",
+    "unit": "ml",
+    "commonBrands": [
+      "Harpic",
+      "Domex"
+    ],
+    "popularity": 80,
+    "searchAliases": [
+      "bathroom cleaner"
+    ]
+  },
+  {
+    "id": "scrubber",
+    "name": "Scrubber Pad",
+    "nameHindi": "स्क्रबर",
+    "nameTelugu": "స్క్రబ్బర్",
+    "nameTamil": "ஸ்க்ரப்பர்",
+    "category": "Cleaning",
+    "subcategory": "Kitchen",
+    "unit": "piece",
+    "commonBrands": [
+      "Scotch Brite",
+      "Vim"
+    ],
+    "popularity": 65,
+    "searchAliases": [
+      "juna",
+      "bartan scrub"
+    ]
+  },
+  {
+    "id": "garbage_bags",
+    "name": "Garbage Bags",
+    "nameHindi": "कूड़ेदान बैग",
+    "nameTelugu": "చెత్త సంచులు",
+    "nameTamil": "குப்பை பைகள்",
+    "category": "Cleaning",
+    "subcategory": "Household",
+    "unit": "pack",
+    "commonBrands": [
+      "Ezee",
+      "Sparkle"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "dustbin bags",
+      "trash bags"
+    ]
+  },
+  {
+    "id": "broom",
+    "name": "Broom",
+    "nameHindi": "झाड़ू",
+    "nameTelugu": "చీపురు",
+    "nameTamil": "விளக்குமாறு",
+    "category": "Cleaning",
+    "subcategory": "Household",
+    "unit": "piece",
+    "commonBrands": [
+      "Gala",
+      "Spotzero"
+    ],
+    "popularity": 40,
+    "searchAliases": [
+      "jhadoo",
+      "phool jhadu"
+    ]
+  },
+  {
+    "id": "mop",
+    "name": "Mop",
+    "nameHindi": "पोछा",
+    "nameTelugu": "తుడుపు",
+    "nameTamil": "மாப்",
+    "category": "Cleaning",
+    "subcategory": "Household",
+    "unit": "piece",
+    "commonBrands": [
+      "Gala",
+      "Spotzero",
+      "Scotch Brite"
+    ],
+    "popularity": 40,
+    "searchAliases": [
+      "pochha",
+      "floor mop"
+    ]
+  },
+  {
+    "id": "bath_soap",
+    "name": "Bath Soap",
+    "nameHindi": "नहाने का साबुन",
+    "nameTelugu": "స్నానం సబ్బు",
+    "nameTamil": "குளியல் சோப்",
+    "category": "Personal Care",
+    "subcategory": "Bathing",
+    "unit": "piece",
+    "commonBrands": [
+      "Lux",
+      "Dove",
+      "Dettol",
+      "Lifebuoy"
+    ],
+    "popularity": 88,
+    "searchAliases": [
+      "nahane ka sabun",
+      "body soap"
+    ]
+  },
+  {
+    "id": "shampoo",
+    "name": "Shampoo",
+    "nameHindi": "शैम्पू",
+    "nameTelugu": "షాంపూ",
+    "nameTamil": "ஷாம்பு",
+    "category": "Personal Care",
+    "subcategory": "Hair Care",
+    "unit": "ml",
+    "commonBrands": [
+      "Dove",
+      "Pantene",
+      "Head & Shoulders",
+      "Clinic Plus"
+    ],
+    "popularity": 80,
+    "searchAliases": []
+  },
+  {
+    "id": "hair_oil",
+    "name": "Hair Oil",
+    "nameHindi": "बालों का तेल",
+    "nameTelugu": "హెయిర్ ఆయిల్",
+    "nameTamil": "தலைமுடி எண்ணெய்",
+    "category": "Personal Care",
+    "subcategory": "Hair Care",
+    "unit": "ml",
+    "commonBrands": [
+      "Parachute",
+      "Dabur Amla",
+      "Bajaj Almond Drops"
+    ],
+    "popularity": 78,
+    "searchAliases": [
+      "coconut hair oil",
+      "balon ka tel"
+    ]
+  },
+  {
+    "id": "toothpaste",
+    "name": "Toothpaste",
+    "nameHindi": "टूथपेस्ट",
+    "nameTelugu": "టూత్ పేస్ట్",
+    "nameTamil": "பற்பசை",
+    "category": "Personal Care",
+    "subcategory": "Oral Care",
+    "unit": "g",
+    "commonBrands": [
+      "Colgate",
+      "Pepsodent",
+      "Sensodyne",
+      "Patanjali"
+    ],
+    "popularity": 92,
+    "searchAliases": [
+      "manjan"
+    ]
+  },
+  {
+    "id": "toothbrush",
+    "name": "Toothbrush",
+    "nameHindi": "टूथब्रश",
+    "nameTelugu": "టూత్ బ్రష్",
+    "nameTamil": "பல் தூரிகை",
+    "category": "Personal Care",
+    "subcategory": "Oral Care",
+    "unit": "piece",
+    "commonBrands": [
+      "Colgate",
+      "Oral-B"
+    ],
+    "popularity": 70,
+    "searchAliases": []
+  },
+  {
+    "id": "face_wash",
+    "name": "Face Wash",
+    "nameHindi": "फेस वॉश",
+    "nameTelugu": "ఫేస్ వాష్",
+    "nameTamil": "முகம் கழுவும் திரவம்",
+    "category": "Personal Care",
+    "subcategory": "Skin Care",
+    "unit": "ml",
+    "commonBrands": [
+      "Himalaya",
+      "Clean & Clear",
+      "Garnier"
+    ],
+    "popularity": 65,
+    "searchAliases": [
+      "face cleanser"
+    ]
+  },
+  {
+    "id": "body_lotion",
+    "name": "Body Lotion",
+    "nameHindi": "बॉडी लोशन",
+    "nameTelugu": "బాడీ లోషన్",
+    "nameTamil": "பாடி லோஷன்",
+    "category": "Personal Care",
+    "subcategory": "Skin Care",
+    "unit": "ml",
+    "commonBrands": [
+      "Nivea",
+      "Vaseline",
+      "Parachute Advansed"
+    ],
+    "popularity": 58,
+    "searchAliases": [
+      "moisturizer"
+    ]
+  },
+  {
+    "id": "sanitary_pads",
+    "name": "Sanitary Pads",
+    "nameHindi": "सैनिटरी पैड",
+    "nameTelugu": "శానిటరీ ప్యాడ్స్",
+    "nameTamil": "சானிட்டரி பேட்",
+    "category": "Personal Care",
+    "subcategory": "Hygiene",
+    "unit": "pack",
+    "commonBrands": [
+      "Whisper",
+      "Stayfree",
+      "Sofy"
+    ],
+    "popularity": 85,
+    "searchAliases": [
+      "pads",
+      "napkins"
+    ]
+  },
+  {
+    "id": "hand_wash",
+    "name": "Hand Wash",
+    "nameHindi": "हैंड वॉश",
+    "nameTelugu": "హ్యాండ్ వాష్",
+    "nameTamil": "கை கழுவும் திரவம்",
+    "category": "Personal Care",
+    "subcategory": "Hygiene",
+    "unit": "ml",
+    "commonBrands": [
+      "Dettol",
+      "Lifebuoy",
+      "Himalaya"
+    ],
+    "popularity": 75,
+    "searchAliases": [
+      "haath dhone ka"
+    ]
+  },
+  {
+    "id": "hand_sanitizer",
+    "name": "Hand Sanitizer",
+    "nameHindi": "हैंड सैनिटाइज़र",
+    "nameTelugu": "హ్యాండ్ శానిటైజర్",
+    "nameTamil": "கை சுத்திகரிப்பான்",
+    "category": "Personal Care",
+    "subcategory": "Hygiene",
+    "unit": "ml",
+    "commonBrands": [
+      "Dettol",
+      "Lifebuoy"
+    ],
+    "popularity": 50,
+    "searchAliases": []
+  },
+  {
+    "id": "peanuts",
+    "name": "Peanuts",
+    "nameHindi": "मूंगफली",
+    "nameTelugu": "వేరుశనగలు",
+    "nameTamil": "நிலக்கடலை",
+    "category": "Dry Fruits & Nuts",
+    "subcategory": "Nuts",
+    "unit": "g",
+    "commonBrands": [
+      "Happilo",
+      "Nutraj"
+    ],
+    "popularity": 65,
+    "searchAliases": [
+      "groundnut",
+      "moongphali"
+    ]
+  },
+  {
+    "id": "cashew",
+    "name": "Cashew Nuts",
+    "nameHindi": "काजू",
+    "nameTelugu": "జీడిపప్పు",
+    "nameTamil": "முந்திரி",
+    "category": "Dry Fruits & Nuts",
+    "subcategory": "Nuts",
+    "unit": "g",
+    "commonBrands": [
+      "Happilo",
+      "Nutraj",
+      "Carnival"
+    ],
+    "popularity": 70,
+    "searchAliases": [
+      "kaju"
+    ]
+  },
+  {
+    "id": "almonds",
+    "name": "Almonds",
+    "nameHindi": "बादाम",
+    "nameTelugu": "బాదం",
+    "nameTamil": "பாதாம்",
+    "category": "Dry Fruits & Nuts",
+    "subcategory": "Nuts",
+    "unit": "g",
+    "commonBrands": [
+      "Happilo",
+      "Nutraj",
+      "Carnival"
+    ],
+    "popularity": 72,
+    "searchAliases": [
+      "badam"
+    ]
+  },
+  {
+    "id": "raisins",
+    "name": "Raisins",
+    "nameHindi": "किशमिश",
+    "nameTelugu": "ఎండు ద్రాక్ష",
+    "nameTamil": "உலர் திராட்சை",
+    "category": "Dry Fruits & Nuts",
+    "subcategory": "Dry Fruits",
+    "unit": "g",
+    "commonBrands": [
+      "Happilo",
+      "Nutraj"
+    ],
+    "popularity": 60,
+    "searchAliases": [
+      "kishmish"
+    ]
+  },
+  {
+    "id": "dates",
+    "name": "Dates",
+    "nameHindi": "खजूर",
+    "nameTelugu": "ఖర్జూరం",
+    "nameTamil": "பேரீச்சம்பழம்",
+    "category": "Dry Fruits & Nuts",
+    "subcategory": "Dry Fruits",
+    "unit": "g",
+    "commonBrands": [
+      "Happilo",
+      "Lion"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "khajur",
+      "khajoor"
+    ]
+  },
+  {
+    "id": "walnuts",
+    "name": "Walnuts",
+    "nameHindi": "अखरोट",
+    "nameTelugu": "అక్రోట్",
+    "nameTamil": "அக்ரூட்",
+    "category": "Dry Fruits & Nuts",
+    "subcategory": "Nuts",
+    "unit": "g",
+    "commonBrands": [
+      "Happilo",
+      "Nutraj"
+    ],
+    "popularity": 50,
+    "searchAliases": [
+      "akhrot"
+    ]
+  },
+  {
+    "id": "frozen_peas",
+    "name": "Frozen Green Peas",
+    "nameHindi": "फ्रोज़न मटर",
+    "nameTelugu": "ఫ్రోజెన్ బఠానీలు",
+    "nameTamil": "உறைந்த பட்டாணி",
+    "category": "Frozen Foods",
+    "subcategory": "Frozen Vegetables",
+    "unit": "g",
+    "commonBrands": [
+      "Safal",
+      "McCain"
+    ],
+    "popularity": 65,
+    "searchAliases": [
+      "frozen matar"
+    ]
+  },
+  {
+    "id": "frozen_corn",
+    "name": "Frozen Sweet Corn",
+    "nameHindi": "फ्रोज़न मक्का",
+    "nameTelugu": "ఫ్రోజెన్ మొక్కజొన్న",
+    "nameTamil": "உறைந்த சோளம்",
+    "category": "Frozen Foods",
+    "subcategory": "Frozen Vegetables",
+    "unit": "g",
+    "commonBrands": [
+      "Safal",
+      "McCain"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "frozen makka",
+      "corn kernels"
+    ]
+  },
+  {
+    "id": "frozen_parathas",
+    "name": "Frozen Parathas",
+    "nameHindi": "फ्रोज़न पराठे",
+    "nameTelugu": "ఫ్రోజెన్ పరాఠాలు",
+    "nameTamil": "உறைந்த பரோட்டா",
+    "category": "Frozen Foods",
+    "subcategory": "Ready to Cook",
+    "unit": "pack",
+    "commonBrands": [
+      "McCain",
+      "ITC Master Chef"
+    ],
+    "popularity": 60,
+    "searchAliases": [
+      "ready paratha"
+    ]
+  },
+  {
+    "id": "ice_cream",
+    "name": "Ice Cream",
+    "nameHindi": "आइसक्रीम",
+    "nameTelugu": "ఐస్ క్రీమ్",
+    "nameTamil": "ஐஸ்கிரீம்",
+    "category": "Frozen Foods",
+    "subcategory": "Ice Cream",
+    "unit": "litre",
+    "commonBrands": [
+      "Amul",
+      "Kwality Walls",
+      "Havmor"
+    ],
+    "popularity": 65,
+    "searchAliases": []
+  },
+  {
+    "id": "papad",
+    "name": "Papad",
+    "nameHindi": "पापड़",
+    "nameTelugu": "అప్పడం",
+    "nameTamil": "அப்பளம்",
+    "category": "Ready to Eat",
+    "subcategory": "Accompaniments",
+    "unit": "pack",
+    "commonBrands": [
+      "Lijjat",
+      "Bikaner",
+      "Haldiram's"
+    ],
+    "popularity": 72,
+    "searchAliases": [
+      "papadum",
+      "appalam"
+    ]
+  },
+  {
+    "id": "coconut_powder",
+    "name": "Desiccated Coconut",
+    "nameHindi": "नारियल बुरादा",
+    "nameTelugu": "కొబ్బరి పొడి",
+    "nameTamil": "தேங்காய் தூள்",
+    "category": "Essentials",
+    "subcategory": "Baking",
+    "unit": "g",
+    "commonBrands": [
+      "KLF",
+      "Eastern"
+    ],
+    "popularity": 40,
+    "searchAliases": [
+      "coconut powder",
+      "copra"
+    ]
+  },
+  {
+    "id": "baking_soda",
+    "name": "Baking Soda",
+    "nameHindi": "बेकिंग सोडा",
+    "nameTelugu": "బేకింగ్ సోడా",
+    "nameTamil": "சமையல் சோடா",
+    "category": "Essentials",
+    "subcategory": "Baking",
+    "unit": "g",
+    "commonBrands": [
+      "Tata",
+      "SOS"
+    ],
+    "popularity": 45,
+    "searchAliases": [
+      "meetha soda",
+      "cooking soda"
+    ]
+  },
+  {
+    "id": "food_colour",
+    "name": "Food Colour",
+    "nameHindi": "फूड कलर",
+    "nameTelugu": "ఫుడ్ కలర్",
+    "nameTamil": "உணவு நிறமி",
+    "category": "Essentials",
+    "subcategory": "Baking",
+    "unit": "g",
+    "commonBrands": [
+      "Rajdhani",
+      "Tops"
+    ],
+    "popularity": 30,
+    "searchAliases": [
+      "rang"
+    ]
+  },
+  {
+    "id": "fennel_seeds",
+    "name": "Fennel Seeds",
+    "nameHindi": "सौंफ",
+    "nameTelugu": "సోంపు",
+    "nameTamil": "பெருஞ்சீரகம்",
+    "category": "Spices & Masala",
+    "subcategory": "Whole Spices",
+    "unit": "g",
+    "commonBrands": [
+      "Catch",
+      "MDH"
+    ],
+    "popularity": 60,
+    "searchAliases": [
+      "saunf"
+    ]
+  },
+  {
+    "id": "fenugreek_seeds",
+    "name": "Fenugreek Seeds",
+    "nameHindi": "मेथी दाना",
+    "nameTelugu": "మెంతులు",
+    "nameTamil": "வெந்தயம்",
+    "category": "Spices & Masala",
+    "subcategory": "Whole Spices",
+    "unit": "g",
+    "commonBrands": [
+      "Catch",
+      "MDH"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "methi dana",
+      "methi seeds"
+    ]
+  },
+  {
+    "id": "dry_red_chilli",
+    "name": "Dry Red Chilli",
+    "nameHindi": "साबुत लाल मिर्च",
+    "nameTelugu": "ఎండు మిర్చి",
+    "nameTamil": "காய்ந்த மிளகாய்",
+    "category": "Spices & Masala",
+    "subcategory": "Whole Spices",
+    "unit": "g",
+    "commonBrands": [
+      "Catch",
+      "MDH"
+    ],
+    "popularity": 68,
+    "searchAliases": [
+      "sukhi lal mirch",
+      "whole red chilli"
+    ]
+  },
+  {
+    "id": "sesame_seeds",
+    "name": "Sesame Seeds",
+    "nameHindi": "तिल",
+    "nameTelugu": "నువ్వులు",
+    "nameTamil": "எள்",
+    "category": "Spices & Masala",
+    "subcategory": "Seeds",
+    "unit": "g",
+    "commonBrands": [
+      "Catch",
+      "24 Mantra"
+    ],
+    "popularity": 45,
+    "searchAliases": [
+      "til"
+    ]
+  },
+  {
+    "id": "poppy_seeds",
+    "name": "Poppy Seeds",
+    "nameHindi": "खसखस",
+    "nameTelugu": "గసగసాలు",
+    "nameTamil": "கசகசா",
+    "category": "Spices & Masala",
+    "subcategory": "Seeds",
+    "unit": "g",
+    "commonBrands": [
+      "Catch",
+      "MDH"
+    ],
+    "popularity": 40,
+    "searchAliases": [
+      "khuskhus",
+      "posto"
+    ]
+  },
+  {
+    "id": "aluminium_foil",
+    "name": "Aluminium Foil",
+    "nameHindi": "एल्यूमिनियम फॉइल",
+    "nameTelugu": "అల్యూమినియం ఫాయిల్",
+    "nameTamil": "அலுமினிய ஃபாயில்",
+    "category": "Kitchen Essentials",
+    "subcategory": "Wraps",
+    "unit": "roll",
+    "commonBrands": [
+      "Freshwrapp",
+      "Hindalco"
+    ],
+    "popularity": 50,
+    "searchAliases": [
+      "foil paper"
+    ]
+  },
+  {
+    "id": "cling_wrap",
+    "name": "Cling Wrap",
+    "nameHindi": "क्लिंग रैप",
+    "nameTelugu": "క్లింగ్ ర్యాప్",
+    "nameTamil": "கிளிங் ராப்",
+    "category": "Kitchen Essentials",
+    "subcategory": "Wraps",
+    "unit": "roll",
+    "commonBrands": [
+      "Freshwrapp"
+    ],
+    "popularity": 40,
+    "searchAliases": [
+      "food wrap",
+      "plastic wrap"
+    ]
+  },
+  {
+    "id": "tissue_paper",
+    "name": "Tissue Paper",
+    "nameHindi": "टिशू पेपर",
+    "nameTelugu": "టిష్యూ పేపర్",
+    "nameTamil": "டிஷ்யூ பேப்பர்",
+    "category": "Kitchen Essentials",
+    "subcategory": "Paper Products",
+    "unit": "roll",
+    "commonBrands": [
+      "Bella",
+      "Scott"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "kitchen roll",
+      "paper towel"
+    ]
+  },
+  {
+    "id": "matchbox",
+    "name": "Matchbox",
+    "nameHindi": "माचिस",
+    "nameTelugu": "అగ్గిపెట్టె",
+    "nameTamil": "தீப்பெட்டி",
+    "category": "Kitchen Essentials",
+    "subcategory": "Ignition",
+    "unit": "pack",
+    "commonBrands": [
+      "Ship",
+      "Homelite"
+    ],
+    "popularity": 60,
+    "searchAliases": [
+      "maachis"
+    ]
+  },
+  {
+    "id": "muesli",
+    "name": "Muesli",
+    "nameHindi": "म्यूसली",
+    "nameTelugu": "మ్యూస్లీ",
+    "nameTamil": "மியூஸ்லி",
+    "category": "Breakfast",
+    "subcategory": "Cereal",
+    "unit": "g",
+    "commonBrands": [
+      "Bagrry's",
+      "Kellogg's"
+    ],
+    "popularity": 45,
+    "searchAliases": [
+      "granola",
+      "cereal"
+    ]
+  },
+  {
+    "id": "cornflakes",
+    "name": "Cornflakes",
+    "nameHindi": "कॉर्नफ्लेक्स",
+    "nameTelugu": "కార్న్ ఫ్లేక్స్",
+    "nameTamil": "கார்ன்ஃபிளேக்ஸ்",
+    "category": "Breakfast",
+    "subcategory": "Cereal",
+    "unit": "g",
+    "commonBrands": [
+      "Kellogg's",
+      "Bagrry's"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "corn flakes"
+    ]
+  },
+  {
+    "id": "oats",
+    "name": "Oats",
+    "nameHindi": "ओट्स",
+    "nameTelugu": "ఓట్స్",
+    "nameTamil": "ஓட்ஸ்",
+    "category": "Breakfast",
+    "subcategory": "Cereal",
+    "unit": "g",
+    "commonBrands": [
+      "Quaker",
+      "Saffola",
+      "Bagrry's"
+    ],
+    "popularity": 60,
+    "searchAliases": [
+      "rolled oats",
+      "instant oats"
+    ]
+  },
+  {
+    "id": "honey",
+    "name": "Honey",
+    "nameHindi": "शहद",
+    "nameTelugu": "తేనె",
+    "nameTamil": "தேன்",
+    "category": "Breakfast",
+    "subcategory": "Spreads",
+    "unit": "g",
+    "commonBrands": [
+      "Dabur",
+      "Patanjali",
+      "Saffola"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "shahad",
+      "madhu"
+    ]
+  },
+  {
+    "id": "jam",
+    "name": "Mixed Fruit Jam",
+    "nameHindi": "फ्रूट जैम",
+    "nameTelugu": "పండ్ల జామ్",
+    "nameTamil": "பழ ஜாம்",
+    "category": "Breakfast",
+    "subcategory": "Spreads",
+    "unit": "g",
+    "commonBrands": [
+      "Kissan",
+      "Tops"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "fruit jam"
+    ]
+  },
+  {
+    "id": "peanut_butter",
+    "name": "Peanut Butter",
+    "nameHindi": "पीनट बटर",
+    "nameTelugu": "పీనట్ బటర్",
+    "nameTamil": "வேர்க்கடலை வெண்ணெய்",
+    "category": "Breakfast",
+    "subcategory": "Spreads",
+    "unit": "g",
+    "commonBrands": [
+      "Pintola",
+      "MyFitness",
+      "Sundrop"
+    ],
+    "popularity": 45,
+    "searchAliases": []
+  },
+  {
+    "id": "coconut_milk",
+    "name": "Coconut Milk",
+    "nameHindi": "नारियल दूध",
+    "nameTelugu": "కొబ్బరి పాలు",
+    "nameTamil": "தேங்காய் பால்",
+    "category": "Essentials",
+    "subcategory": "Canned",
+    "unit": "ml",
+    "commonBrands": [
+      "Dabur",
+      "KLF"
+    ],
+    "popularity": 40,
+    "searchAliases": [
+      "nariyal doodh"
+    ]
+  },
+  {
+    "id": "condensed_milk",
+    "name": "Condensed Milk",
+    "nameHindi": "कंडेंस्ड मिल्क",
+    "nameTelugu": "కండెన్స్డ్ మిల్క్",
+    "nameTamil": "கண்டன்ஸ்டு பால்",
+    "category": "Essentials",
+    "subcategory": "Canned",
+    "unit": "g",
+    "commonBrands": [
+      "Milkmaid",
+      "Amul Mithai Mate"
+    ],
+    "popularity": 45,
+    "searchAliases": [
+      "milkmaid"
+    ]
+  },
+  {
+    "id": "milk_powder",
+    "name": "Milk Powder",
+    "nameHindi": "दूध पाउडर",
+    "nameTelugu": "పాల పొడి",
+    "nameTamil": "பால் தூள்",
+    "category": "Dairy",
+    "subcategory": "Milk",
+    "unit": "g",
+    "commonBrands": [
+      "Amul",
+      "Everyday"
+    ],
+    "popularity": 40,
+    "searchAliases": [
+      "doodh powder"
+    ]
+  },
+  {
+    "id": "mineral_water",
+    "name": "Packaged Water",
+    "nameHindi": "पानी की बोतल",
+    "nameTelugu": "ప్యాకేజ్డ్ వాటర్",
+    "nameTamil": "பேக்கேஜ்டு தண்ணீர்",
+    "category": "Beverages",
+    "subcategory": "Water",
+    "unit": "litre",
+    "commonBrands": [
+      "Bisleri",
+      "Kinley",
+      "Aquafina"
+    ],
+    "popularity": 60,
+    "searchAliases": [
+      "bisleri",
+      "drinking water"
+    ]
+  },
+  {
+    "id": "soft_drink",
+    "name": "Soft Drink",
+    "nameHindi": "कोल्ड ड्रिंक",
+    "nameTelugu": "సాఫ్ట్ డ్రింక్",
+    "nameTamil": "குளிர்பானம்",
+    "category": "Beverages",
+    "subcategory": "Carbonated",
+    "unit": "litre",
+    "commonBrands": [
+      "Coca-Cola",
+      "Pepsi",
+      "Thums Up",
+      "Sprite"
+    ],
+    "popularity": 60,
+    "searchAliases": [
+      "cold drink",
+      "soda"
+    ]
+  },
+  {
+    "id": "juice",
+    "name": "Fruit Juice",
+    "nameHindi": "फलों का रस",
+    "nameTelugu": "పండ్ల రసం",
+    "nameTamil": "பழச்சாறு",
+    "category": "Beverages",
+    "subcategory": "Juices",
+    "unit": "litre",
+    "commonBrands": [
+      "Real",
+      "Tropicana",
+      "Paper Boat"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "mango juice",
+      "orange juice"
+    ]
+  },
+  {
+    "id": "lassi",
+    "name": "Lassi",
+    "nameHindi": "लस्सी",
+    "nameTelugu": "లస్సీ",
+    "nameTamil": "லஸ்ஸி",
+    "category": "Beverages",
+    "subcategory": "Dairy Drinks",
+    "unit": "ml",
+    "commonBrands": [
+      "Amul",
+      "Mother Dairy"
+    ],
+    "popularity": 50,
+    "searchAliases": [
+      "sweet lassi",
+      "mango lassi"
+    ]
+  },
+  {
+    "id": "buttermilk",
+    "name": "Buttermilk (Chaas)",
+    "nameHindi": "छाछ",
+    "nameTelugu": "మజ్జిగ",
+    "nameTamil": "மோர்",
+    "category": "Beverages",
+    "subcategory": "Dairy Drinks",
+    "unit": "ml",
+    "commonBrands": [
+      "Amul",
+      "Mother Dairy"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "chaach",
+      "mattha"
+    ]
+  },
+  {
+    "id": "health_drink",
+    "name": "Health Drink",
+    "nameHindi": "हेल्थ ड्रिंक",
+    "nameTelugu": "హెల్త్ డ్రింక్",
+    "nameTamil": "ஹெல்த் டிரிங்க்",
+    "category": "Beverages",
+    "subcategory": "Health",
+    "unit": "g",
+    "commonBrands": [
+      "Bournvita",
+      "Horlicks",
+      "Complan"
+    ],
+    "popularity": 60,
+    "searchAliases": [
+      "bournvita",
+      "horlicks"
+    ]
+  },
+  {
+    "id": "eggs",
+    "name": "Eggs",
+    "nameHindi": "अंडे",
+    "nameTelugu": "గుడ్లు",
+    "nameTamil": "முட்டை",
+    "category": "Eggs & Meat",
+    "subcategory": "Eggs",
+    "unit": "pack",
+    "commonBrands": [
+      "ITC",
+      "Fresho"
+    ],
+    "popularity": 80,
+    "searchAliases": [
+      "anda",
+      "ande"
+    ]
+  },
+  {
+    "id": "saffron",
+    "name": "Saffron (Kesar)",
+    "nameHindi": "केसर",
+    "nameTelugu": "కుంకుమ పువ్వు",
+    "nameTamil": "குங்குமப்பூ",
+    "category": "Spices & Masala",
+    "subcategory": "Premium Spices",
+    "unit": "g",
+    "commonBrands": [
+      "Tata Sampann",
+      "Catch"
+    ],
+    "popularity": 35,
+    "searchAliases": [
+      "kesar"
+    ]
+  },
+  {
+    "id": "nutmeg",
+    "name": "Nutmeg",
+    "nameHindi": "जायफल",
+    "nameTelugu": "జాజికాయ",
+    "nameTamil": "ஜாதிக்காய்",
+    "category": "Spices & Masala",
+    "subcategory": "Whole Spices",
+    "unit": "g",
+    "commonBrands": [
+      "Catch",
+      "MDH"
+    ],
+    "popularity": 35,
+    "searchAliases": [
+      "jaiphal"
+    ]
+  },
+  {
+    "id": "agarbatti",
+    "name": "Incense Sticks",
+    "nameHindi": "अगरबत्ती",
+    "nameTelugu": "అగరబత్తులు",
+    "nameTamil": "ஊதுபத்தி",
+    "category": "Puja Essentials",
+    "subcategory": "Puja",
+    "unit": "pack",
+    "commonBrands": [
+      "Cycle",
+      "Zed Black",
+      "Patanjali"
+    ],
+    "popularity": 65,
+    "searchAliases": [
+      "agarbatti",
+      "dhoop"
+    ]
+  },
+  {
+    "id": "camphor",
+    "name": "Camphor",
+    "nameHindi": "कपूर",
+    "nameTelugu": "కర్పూరం",
+    "nameTamil": "கற்பூரம்",
+    "category": "Puja Essentials",
+    "subcategory": "Puja",
+    "unit": "g",
+    "commonBrands": [
+      "Mangalam",
+      "Cycle"
+    ],
+    "popularity": 50,
+    "searchAliases": [
+      "kapur"
+    ]
+  },
+  {
+    "id": "diya_oil",
+    "name": "Diya/Lamp Oil",
+    "nameHindi": "दीया तेल",
+    "nameTelugu": "దీపం నూనె",
+    "nameTamil": "விளக்கு எண்ணெய்",
+    "category": "Puja Essentials",
+    "subcategory": "Puja",
+    "unit": "ml",
+    "commonBrands": [
+      "Patanjali",
+      "Postman"
+    ],
+    "popularity": 45,
+    "searchAliases": [
+      "pooja oil",
+      "til oil for diya"
+    ]
+  },
+  {
+    "id": "mosquito_repellent",
+    "name": "Mosquito Repellent",
+    "nameHindi": "मच्छर भगाने वाला",
+    "nameTelugu": "దోమల నివారణి",
+    "nameTamil": "கொசு விரட்டி",
+    "category": "Household",
+    "subcategory": "Pest Control",
+    "unit": "pack",
+    "commonBrands": [
+      "Good Knight",
+      "All Out",
+      "Mortein"
+    ],
+    "popularity": 70,
+    "searchAliases": [
+      "machhar repellent",
+      "mosquito coil",
+      "liquid vaporizer"
+    ]
+  },
+  {
+    "id": "room_freshener",
+    "name": "Room Freshener",
+    "nameHindi": "रूम फ्रेशनर",
+    "nameTelugu": "రూమ్ ఫ్రెషనర్",
+    "nameTamil": "ரூம் ஃப்ரெஷனர்",
+    "category": "Household",
+    "subcategory": "Air Care",
+    "unit": "ml",
+    "commonBrands": [
+      "Odonil",
+      "Ambi Pur"
+    ],
+    "popularity": 45,
+    "searchAliases": [
+      "air freshener"
+    ]
+  },
+  {
+    "id": "naphthalene_balls",
+    "name": "Naphthalene Balls",
+    "nameHindi": "नैफ्थलीन की गोलियां",
+    "nameTelugu": "నాఫ్తలీన్ బంతులు",
+    "nameTamil": "நாப்தலீன் உருண்டைகள்",
+    "category": "Household",
+    "subcategory": "Pest Control",
+    "unit": "pack",
+    "commonBrands": [
+      "Odonil"
+    ],
+    "popularity": 35,
+    "searchAliases": [
+      "moth balls"
+    ]
+  },
+  {
+    "id": "batteries",
+    "name": "Batteries",
+    "nameHindi": "बैटरी",
+    "nameTelugu": "బ్యాటరీలు",
+    "nameTamil": "பேட்டரிகள்",
+    "category": "Household",
+    "subcategory": "Electrical",
+    "unit": "pack",
+    "commonBrands": [
+      "Duracell",
+      "Eveready"
+    ],
+    "popularity": 40,
+    "searchAliases": [
+      "AA batteries",
+      "cell"
+    ]
+  },
+  {
+    "id": "quinoa",
+    "name": "Quinoa",
+    "nameHindi": "क्विनोआ",
+    "nameTelugu": "క్వినోవా",
+    "nameTamil": "குயினோவா",
+    "category": "Rice & Flour",
+    "subcategory": "Millets & Grains",
+    "unit": "kg",
+    "commonBrands": [
+      "India Gate",
+      "Vedaka",
+      "True Elements",
+      "NourishVitals"
+    ],
+    "popularity": 65,
+    "searchAliases": [
+      "quinoa seeds",
+      "white quinoa",
+      "organic quinoa"
+    ]
+  },
+  {
+    "id": "mix_seeds",
+    "name": "Mix Seeds",
+    "nameHindi": "मिक्स बीज",
+    "nameTelugu": "మిక్స్ సీడ్స్",
+    "nameTamil": "கலப்பு விதைகள்",
+    "category": "Dry Fruits & Nuts",
+    "subcategory": "Seeds",
+    "unit": "g",
+    "commonBrands": [
+      "True Elements",
+      "Vedaka",
+      "Yoga Bar",
+      "Nutraj"
+    ],
+    "popularity": 60,
+    "searchAliases": [
+      "mixed seeds",
+      "seed mix",
+      "pumpkin sunflower seeds",
+      "roasted seeds"
+    ]
+  },
+  {
+    "id": "chia_seeds",
+    "name": "Chia Seeds",
+    "nameHindi": "चिया बीज",
+    "nameTelugu": "చియా విత్తనాలు",
+    "nameTamil": "சியா விதைகள்",
+    "category": "Dry Fruits & Nuts",
+    "subcategory": "Seeds",
+    "unit": "g",
+    "commonBrands": [
+      "True Elements",
+      "Vedaka",
+      "Soulfull",
+      "Nutraj"
+    ],
+    "popularity": 62,
+    "searchAliases": [
+      "chia",
+      "sabja seeds"
+    ]
+  },
+  {
+    "id": "flax_seeds",
+    "name": "Flax Seeds",
+    "nameHindi": "अलसी के बीज",
+    "nameTelugu": "అవిసె గింజలు",
+    "nameTamil": "ஆளி விதைகள்",
+    "category": "Dry Fruits & Nuts",
+    "subcategory": "Seeds",
+    "unit": "g",
+    "commonBrands": [
+      "True Elements",
+      "Vedaka",
+      "Organic Tattva",
+      "Nutraj"
+    ],
+    "popularity": 58,
+    "searchAliases": [
+      "flaxseed",
+      "alsi",
+      "linseed"
+    ]
+  },
+  {
+    "id": "pumpkin_seeds",
+    "name": "Pumpkin Seeds",
+    "nameHindi": "कद्दू के बीज",
+    "nameTelugu": "గుమ్మడి విత్తనాలు",
+    "nameTamil": "பூசணி விதைகள்",
+    "category": "Dry Fruits & Nuts",
+    "subcategory": "Seeds",
+    "unit": "g",
+    "commonBrands": [
+      "True Elements",
+      "Vedaka",
+      "Happilo",
+      "Nutraj"
+    ],
+    "popularity": 55,
+    "searchAliases": [
+      "pumpkin seed",
+      "pepita"
+    ]
+  },
+  {
+    "id": "sunflower_seeds",
+    "name": "Sunflower Seeds",
+    "nameHindi": "सूरजमुखी के बीज",
+    "nameTelugu": "పొద్దుతిరుగుడు విత్తనాలు",
+    "nameTamil": "சூரியகாந்தி விதைகள்",
+    "category": "Dry Fruits & Nuts",
+    "subcategory": "Seeds",
+    "unit": "g",
+    "commonBrands": [
+      "True Elements",
+      "Vedaka",
+      "Happilo"
+    ],
+    "popularity": 52,
+    "searchAliases": [
+      "sunflower seed"
+    ]
+  }
+]
